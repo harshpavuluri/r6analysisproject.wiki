@@ -1,0 +1,7 @@
+Created the main runner program that will run essentially everything. I made sure to import the data frames into it as globals so it is accessable by my program, though I will just plug these into imported functions.
+
+I also began to create a generic stat file which will help me figure out how the players overall aim is. For this I wanted to compare to headshots because this "aims" to be a true marker of skill. Since any headshot in Siege will take out an opponent, I think seeing headshots per engagment is an interesting stat because it shows how well a player can find the headshot in each engagment. To figure out the number of engagments, we sum the total number of deaths and kills and then take about 5% off this sum to account for irregular deaths and kills such as suicides, traps, etc. Then we do a direct division of the sum of headshots.
+
+![Capture](https://user-images.githubusercontent.com/60828451/104854371-3d519580-58d4-11eb-8133-33176e1ec837.PNG)
+
+This should help show the players over-arching aim and how how they play. We can import this simple calculation later into more sophisticated models such as tracking this over time to see how a players aim develops over time and such.
