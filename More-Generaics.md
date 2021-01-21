@@ -1,0 +1,1 @@
+I figured that seeing the percentage of engagements that a player wins would also be fairly useful as well. Though the player may not get the headshot every time, they may be able to finish the fight while coming out alive. So I figured that this would be useful to show if a player is able to consistently be able to take fights and be able to frag kills.
